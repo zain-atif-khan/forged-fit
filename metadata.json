@@ -1,0 +1,7 @@
+{
+  "name": "AUREUS Athletic & Wellness Club",
+  "description": "An ultra-premium private members athletic and wellness sanctuary featuring bespoke personal coaching, state-of-the-art facilities, luxury recovery lounge, and holistic nutrition.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
